@@ -1,6 +1,6 @@
 Oi, eu sou o **Gabriel Bernardino**, estudante e desenvolvedor de software em formação!
 
-Tenho 17 anos, estou no 3º ano do Ensino Médio e vou cursar **Engenharia de Software na UniSenai**, em Londrina/PR. Sou autodidata e aprendo programação construindo projetos reais: concluí o curso **Python Development da FIAP (80 horas)** e atuo com foco em **desenvolvimento back-end com Python, FastAPI, análise de dados com pandas e IA aplicada**. Estou buscando minha primeira oportunidade em TI (**Jovem Aprendiz ou estágio, 100% remoto**).
+Tenho 17 anos, concluí o Ensino Médio em 2026 e vou cursar **Engenharia de Software na UniSenai**, em Londrina/PR, a partir de fevereiro de 2027. Sou autodidata e aprendo programação construindo projetos reais: concluí o curso **Python Development da FIAP (80 horas)** e atuo com foco em **desenvolvimento back-end com Python, FastAPI, análise de dados com pandas e IA aplicada**. Estou buscando minha primeira oportunidade em TI (**Jovem Aprendiz ou estágio, 100% remoto**).
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
@@ -8,14 +8,20 @@ Tenho 17 anos, estou no 3º ano do Ensino Médio e vou cursar **Engenharia de So
   <img align="center" alt="TypeScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
   <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
   <img align="center" alt="Tailwind CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg">
+  <img align="center" alt="Next.js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg">
+  <img align="center" alt="Supabase" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg">
   <img align="center" alt="PostgreSQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
   <img align="center" alt="Git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
 </div>
 
 ## Projetos
 
-* [AlphaRadar B3](https://github.com/Bersdev/Alpharadar-B3) ([demo](https://alpharadar-b3.up.railway.app/)): plataforma de análise de investimentos com motor de cálculo em Python (FastAPI) e dashboard em Next.js. 39 testes e CI no GitHub Actions.
-* [Build in Public](https://github.com/Bersdev/Build_In_Public) ([app](https://build-in-public-rho.vercel.app/)): aplicativo para registrar e acompanhar a evolução nos estudos de programação, com FastAPI, React e PostgreSQL.
+* [ÁguiaInvest](https://github.com/Bersdev/AguiaInvest) ([demo](https://aguiainvest.vercel.app/)): plataforma de análise de investimentos com motor de cálculo em Python (FastAPI) e dashboard em Next.js. 94 testes e CI no GitHub Actions.
+* [DevTrack](https://github.com/Bersdev/DevTrack) ([app](https://devtrack-estudos.vercel.app/)): plataforma para planejar e acompanhar a evolução nos estudos de programação (aulas do YouTube, cronograma automático, mapas de roadmap), com FastAPI, React e PostgreSQL. 419 testes com pytest.
+* [Orçamento Facilitado](https://orcamento-facilitado-omega.vercel.app/) (código privado): micro-SaaS (PWA) para prestadores de serviço enviarem orçamentos por link no WhatsApp e o cliente aprovar com 1 clique. Next.js, TypeScript e Supabase.
+* [Casa Planejada](https://github.com/Bersdev/Casa-Planejada): app (PWA) de planejamento financeiro da casa, com contas, cartões, dívidas, obras e reservas, leitura de nota fiscal por IA (Groq), avisos push e backup cifrado. Next.js, TypeScript e Supabase.
+
+Projetos autorais, com apoio de IA (Claude Code).
 
 ## Estatísticas
 
